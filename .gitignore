@@ -7,3 +7,5 @@ testing.py
 cache
 .venv
 .directory
+config.bat
+node_modules
